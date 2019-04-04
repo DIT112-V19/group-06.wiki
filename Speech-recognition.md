@@ -1,0 +1,1 @@
+All of the features of the app should be able to be controlled with speech recognition.
