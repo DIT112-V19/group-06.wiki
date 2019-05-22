@@ -1,6 +1,5 @@
-The system should allow for controlling the cars movements with voice commands.
-The system should only allow for basic commands such as start, stop and direction(forward/backward).
-
-The system should in the case where it does not recognise a voice command return a request for the user to repeat the command.
-
-The system should in the case where it does not recognise a voice command make the car stop and wait for a viable command.
+## **Functional Requirements:**
+1. The system shall allow for controlling the cars movements with voice commands.
+2. The system shall only allow for basic commands such as start, stop and direction(forward/backward).
+3. The system shall in the case where it does not recognise a voice command return a request for the user to repeat the command.
+4. The system shall in the case where it does not recognise a voice command make the car stop and wait for a viable command.
