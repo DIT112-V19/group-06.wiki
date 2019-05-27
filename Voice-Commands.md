@@ -6,5 +6,6 @@
 
 
 ## **Nonfunctional Requirements:**
-1. The system should take less than 3 seconds to recognize the voice command.
-2. The car should take less than 5 seconds to start implementing the commands.
+1. The system should take less than 2 seconds to recognize the voice command.
+2. The car should take less than 3 seconds to start implementing the commands.
+3. The car shall recognize different accent of voice commands. 
