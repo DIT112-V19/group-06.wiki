@@ -5,6 +5,6 @@
 
 ## **Nonfunctional Requirements:**
 1. 90% of users should know how to use the app without any background knowledge.
-2. It should be less than 10 seconds to connect the app with the car.
+2. It should be less than 3 seconds to connect the app with the car.
 
 
