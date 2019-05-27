@@ -5,4 +5,4 @@
 
 ## **Nonfunctional Requirements:**
 1. The angle the car oscillates should be smaller than 45 degrees when it is moving.
-2. The system should take less than 5 seconds to detect the line.
+2. The system should take less than 2 seconds to detect the line.
