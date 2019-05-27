@@ -3,3 +3,6 @@
 2. The system shall only allow for basic commands such as start, stop and direction(forward/backward).
 3. The system shall in the case where it does not recognise a voice command return a request for the user to repeat the command.
 4. The system shall in the case where it does not recognise a voice command make the car stop and wait for a viable command.
+
+
+## **Nonfunctional Requirements:**
